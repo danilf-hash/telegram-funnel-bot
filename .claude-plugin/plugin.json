@@ -1,0 +1,7 @@
+{
+  "name": "telegram-funnel-bot",
+  "version": "0.1.0",
+  "description": "Создаёт Telegram-бот автоворонки из текстов direct-funnel. Генерирует код, настраивает BotFather, запускает.",
+  "author": "darobots",
+  "skills": ["skills/telegram-funnel-bot/SKILL.md"]
+}
